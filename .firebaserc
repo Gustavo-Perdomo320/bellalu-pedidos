@@ -1,0 +1,14 @@
+{
+  "projects": {
+    "default": "bellalu-inventario"
+  },
+  "targets": {
+    "bellalu-inventario": {
+      "hosting": {
+        "tienda": [
+          "bellalu"
+        ]
+      }
+    }
+  }
+}
